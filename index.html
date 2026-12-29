@@ -4,11 +4,13 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>json5 sheet editor</title>
-    <link href="./index.css" rel="stylesheet" />
+    <link href="./index.css?v=1.0.3" rel="stylesheet" />
   </head>
   <body>
     <script src="https://unpkg.com/lightue@1.0.3/dist/lightue-compat.min.js"></script>
     <script src="https://unpkg.com/json5@2.2.1/dist/index.min.js"></script>
-    <script src="./index.js"></script>
+    <!-- Bump ?v= when index.js/index.css change, so the HTML and the script
+         can never be served from mismatched caches. -->
+    <script src="./index.js?v=1.0.3"></script>
   </body>
 </html>
