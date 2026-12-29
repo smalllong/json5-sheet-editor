@@ -56,6 +56,24 @@ td.header-top {
   background-color: #eee;
   text-align: center;
 }
+td.header-left,
+td.header-top {
+  cursor: grab;
+  user-select: none;
+}
+td.header-left:active,
+td.header-top:active {
+  cursor: grabbing;
+}
+td.drag-over {
+  outline: 2px dashed #080;
+  outline-offset: -2px;
+}
+.tip {
+  color: #888;
+  font-size: 12px;
+  margin-left: 8px;
+}
 
 td:focus,
 td.selected {
